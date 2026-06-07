@@ -1,0 +1,4 @@
+interface:
+  display_name: "Stock Race Video"
+  short_description: "Generate Remotion stock race videos from Excel price data."
+  default_prompt: "Create a Remotion stock-race video from my Excel stock price data."

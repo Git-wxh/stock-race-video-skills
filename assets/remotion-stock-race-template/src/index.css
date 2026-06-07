@@ -1,0 +1,199 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family:
+    Inter, "Microsoft YaHei", "PingFang SC", "Noto Sans CJK SC", Arial,
+    sans-serif;
+}
+
+.video {
+  overflow: hidden;
+  color: #f8fafc;
+  background:
+    linear-gradient(180deg, rgba(13, 20, 35, 0.92), rgba(9, 12, 20, 0.98)),
+    #0b0f19;
+}
+
+.backgroundGrid {
+  position: absolute;
+  inset: 0;
+  opacity: 0.3;
+  background-image:
+    linear-gradient(rgba(255, 255, 255, 0.06) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.06) 1px, transparent 1px);
+  background-size: 54px 54px;
+}
+
+.hero {
+  position: absolute;
+  left: 112px;
+  right: 112px;
+  top: 158px;
+}
+
+.kicker {
+  color: #93c5fd;
+  font-size: 34px;
+  font-weight: 700;
+}
+
+h1 {
+  max-width: 910px;
+  margin: 24px 0 18px;
+  font-size: 64px;
+  line-height: 1.1;
+  letter-spacing: 0;
+}
+
+.dateRange {
+  color: #cbd5e1;
+  font-size: 32px;
+}
+
+.chartShell {
+  position: absolute;
+  inset: 332px 0 auto;
+  height: 1120px;
+}
+
+.chartSvg {
+  position: absolute;
+  inset: 0;
+  width: 1080px;
+  height: 1480px;
+}
+
+.focusPanel {
+  fill: rgba(15, 23, 42, 0.22);
+  stroke: rgba(226, 232, 240, 0.08);
+  stroke-width: 2;
+}
+
+.gridLine {
+  stroke: rgba(226, 232, 240, 0.15);
+  stroke-width: 2;
+}
+
+.yearLine {
+  stroke: rgba(148, 163, 184, 0.13);
+  stroke-width: 2;
+}
+
+.axisLine {
+  stroke: rgba(226, 232, 240, 0.42);
+  stroke-width: 3;
+}
+
+.axisText {
+  fill: #94a3b8;
+  font-size: 27px;
+  font-weight: 650;
+}
+
+.tagBg {
+  fill: rgba(15, 23, 42, 0.88);
+  stroke: rgba(226, 232, 240, 0.18);
+  stroke-width: 1.5;
+}
+
+.tagName {
+  font-size: 16px;
+  font-weight: 800;
+}
+
+.tagValue {
+  fill: #f8fafc;
+  font-size: 22px;
+  font-weight: 850;
+}
+
+.monthPill {
+  position: absolute;
+  left: 72px;
+  top: 930px;
+  min-width: 245px;
+  padding: 20px 28px;
+  border: 1px solid rgba(226, 232, 240, 0.16);
+  border-radius: 8px;
+  background: rgba(15, 23, 42, 0.84);
+  color: #e2e8f0;
+  font-size: 38px;
+  font-weight: 850;
+}
+
+.resultPanel {
+  position: absolute;
+  left: 72px;
+  right: 72px;
+  bottom: 86px;
+  padding: 34px;
+  border: 1px solid rgba(226, 232, 240, 0.14);
+  border-radius: 8px;
+  background: rgba(15, 23, 42, 0.9);
+}
+
+.resultTitle {
+  margin-bottom: 22px;
+  color: #cbd5e1;
+  font-size: 30px;
+  font-weight: 800;
+}
+
+.resultRows {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.resultRow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 30px;
+  padding: 24px 0;
+  border-top: 1px solid rgba(226, 232, 240, 0.12);
+}
+
+.resultCode {
+  color: #f8fafc;
+  font-size: 34px;
+  font-weight: 900;
+}
+
+.resultName {
+  margin-top: 7px;
+  color: #94a3b8;
+  font-size: 27px;
+  font-weight: 700;
+}
+
+.resultNumbers {
+  text-align: right;
+  color: #f8fafc;
+  font-size: 38px;
+  font-weight: 900;
+}
+
+.resultNumbers span {
+  display: block;
+  margin-top: 8px;
+  font-size: 28px;
+}
+
+.positive {
+  color: #22c55e;
+}
+
+.negative {
+  color: #fb923c;
+}
+
+.disclaimer {
+  margin-top: 24px;
+  color: #94a3b8;
+  font-size: 22px;
+  line-height: 1.45;
+}
